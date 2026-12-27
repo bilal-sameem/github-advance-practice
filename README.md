@@ -10,6 +10,10 @@ A simple personal profile page introducing my background as a Computer Science s
 ## Technologies
 - HTML5
 - CSS3
+- Python
+- Django
+- AI
+- React
 
 ## Features
 - Minimalist and clean design
