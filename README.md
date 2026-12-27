@@ -1,3 +1,4 @@
+<img width="1920" height="863" alt="pic_one" src="https://github.com/user-attachments/assets/c1116a07-a844-4dfe-a165-d99df07b9993" />
 
 # Personal Introduction
 
